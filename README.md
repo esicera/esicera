@@ -5,7 +5,6 @@
   <p>
     <i>Cloud & Networking Undergraduate | PowerShell, OCI & Azure</i>
   </p>
-  <br/><br/>
   <p>
     <i>Planning to Learn AWS - More to come!</i>
   </p>
